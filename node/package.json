@@ -1,0 +1,1 @@
+{"description":"Five-session NYSE trend bot for make.fun predicted-stocks-week-01 on predicted.gg","name":"harborline-week-trend","private":true,"scripts":{"backtest":"node ../tools/backtest.mjs","bind":"node bind.mjs","bot":"node bot.mjs","test":"node test.mjs"},"type":"module","version":"1.0.0"}
